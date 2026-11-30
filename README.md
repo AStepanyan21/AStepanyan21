@@ -117,19 +117,12 @@ class ArtyomStepanyan:
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AStepanyan21&theme=tokyo-night&hide_border=true&area=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=AStepanyan21&theme=minimal&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-  </picture>
-</p>
-
 ## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake.svg" alt="Snake eating contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake-dark.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake.svg?v=2" alt="Snake eating contributions" />
   </picture>
 </p>
 
