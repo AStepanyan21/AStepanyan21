@@ -111,21 +111,5 @@ class ArtyomStepanyan:
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AStepanyan21&theme=tokyonight&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=AStepanyan21&theme=default&hide_border=true" alt="GitHub streak" />
-  </picture>
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake-dark.svg?v=2" />
-    <img src="https://raw.githubusercontent.com/AStepanyan21/AStepanyan21/output/github-snake.svg?v=2" alt="Snake eating contributions" />
-  </picture>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=120&section=footer" alt="footer" width="100%" />
 </p>
