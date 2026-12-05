@@ -42,7 +42,7 @@ class ArtyomStepanyan:
 <table>
   <tr>
     <td colspan="3" valign="top">
-      <h3>🖼️ <a href="https://github.com/AStepanyan21/ImageCompressor">ImageCompressor</a> <sub>· flagship</sub></h3>
+      <h3>🖼️ <a href="https://github.com/AStepanyan21/ImageCompressor">ImageCompressor</a></h3>
       Full-stack app for compressing and converting images (JPEG, PNG, WebP, AVIF, HEIC, GIF, BMP, TIFF).
       Uploads are queued in <b>RabbitMQ</b> and processed by a <b>MassTransit</b> worker that can run inside the API or as a separate service;
       the UI gets live status over <b>SignalR</b>. Streams files up to 4&nbsp;GB to private S3 storage, uses JWT-cookie auth with Redis sessions,
