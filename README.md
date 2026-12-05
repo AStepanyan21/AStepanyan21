@@ -41,21 +41,34 @@ class ArtyomStepanyan:
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/AStepanyan21/ImageCompressor">Image Compressor</a></h3>
-      Web service for image compression: JWT-cookie auth with Redis sessions, S3/MinIO storage, upload history and before/after comparison. Modular ASP.NET Core solution + React SPA.
+    <td colspan="3" valign="top">
+      <h3>🖼️ <a href="https://github.com/AStepanyan21/ImageCompressor">ImageCompressor</a> <sub>· flagship</sub></h3>
+      Full-stack app for compressing and converting images (JPEG, PNG, WebP, AVIF, HEIC, GIF, BMP, TIFF).
+      Uploads are queued in <b>RabbitMQ</b> and processed by a <b>MassTransit</b> worker that can run inside the API or as a separate service;
+      the UI gets live status over <b>SignalR</b>. Streams files up to 4&nbsp;GB to private S3 storage, uses JWT-cookie auth with Redis sessions,
+      and has a before/after comparison slider, upload history, EN/RU UI and light/dark themes.
       <br/><br/>
       <img src="https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 9" />
       <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
       <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
+      <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="SignalR" />
+      <img src="https://img.shields.io/badge/RabbitMQ%20%2B%20MassTransit-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ + MassTransit" />
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
       <img src="https://img.shields.io/badge/MinIO%20%2F%20S3-C72E49?style=flat-square&logo=minio&logoColor=white" alt="MinIO / S3" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="xUnit" />
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <br/><br/>
+      <a href="https://github.com/AStepanyan21/ImageCompressor">
+        <img src="https://raw.githubusercontent.com/AStepanyan21/ImageCompressor/main/docs/screenshots/compare.png" alt="ImageCompressor: before/after comparison slider" width="100%" />
+      </a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <h3>💬 <a href="https://github.com/AStepanyan21/chat-fastapi">Real-time Chat Backend</a></h3>
       Async chat backend with private &amp; group chats, real-time messaging over WebSockets, read receipts and JWT auth.
       <br/><br/>
@@ -68,9 +81,7 @@ class ArtyomStepanyan:
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>📊 <a href="https://github.com/AStepanyan21/analytics_project">Product Analytics</a></h3>
       Parses Wildberries products by search query, stores them in PostgreSQL and serves a filterable REST API with a React dashboard of tables and charts.
       <br/><br/>
@@ -82,7 +93,7 @@ class ArtyomStepanyan:
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🎬 <a href="https://github.com/AStepanyan21/cinema_project">Cinema Booking System</a></h3>
       Cinema management backend: rooms, schedules, movies and seat booking with live seat availability, plus an admin panel.
       <br/><br/>
