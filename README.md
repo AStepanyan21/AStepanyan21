@@ -20,8 +20,8 @@
 
 ```python
 class ArtyomStepanyan:
-    role       = "Backend Developer / Software Architect"
-    experience = "5+ years"
+    role       = "Backend Developer"
+    experience = "6+ years"
     focus      = ["real-time systems", "microservices", "high-load platforms"]
     languages  = ["Python (Django, FastAPI)", ".NET"]
     location   = "Russia · open to remote 🌍"
